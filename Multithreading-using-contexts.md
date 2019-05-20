@@ -51,4 +51,4 @@ As you can see we have to bind the default context again. That's because when yo
 > - RenderTargets
 
 ## Conclusion
-As you can see it is fairly easy to use multithreading. Don't hesitate to use that feature, it might make your application less CPU bound.
+As you can see it is fairly easy to use multithreading. Don't hesitate to use that feature, it might make your application less CPU bound in the rendering thread.
