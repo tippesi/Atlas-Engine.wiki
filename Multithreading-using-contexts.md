@@ -7,7 +7,7 @@ void App::LoadContent() {
     ...
 }
 ```
-The result is lots of errors and a black screen if not even worse. Every context is associated with a window. The window
+The result is lots of errors and a black screen, if not even worse. Every context is associated with a window. The window
 won't work without a context and the context wouldn't work without a window. That's why you need to attach a context to every new window you create. You also need to attach a window to every context if you want to use that context.
 ```c
 void App::LoadContent() {
