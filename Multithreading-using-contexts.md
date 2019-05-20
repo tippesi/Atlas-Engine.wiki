@@ -44,7 +44,7 @@ void App::LoadContent() {
     ...
 }
 ```
-As you can see we have to bind the default context again. That's because when you attach a context to a window it is automatically bound in the current thread. 
+As you can see we have to bind the default context again. That's because attaching a context to a window will result in the context being bound in the current thread.
 >**Note:**
 >Not all engine objects will be shared across multiple context. Here is a list of all the classes which don't support it:
 > - Meshes (but MeshData is supported)
