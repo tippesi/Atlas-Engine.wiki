@@ -1,4 +1,4 @@
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Home](https://github.com/tippesi/Atlas-Engine/wiki/Home)
   * [Tutorial](https://github.com/tippesi/Atlas-Engine/wiki/Tutorial)
     * [Introduction](https://github.com/tippesi/Atlas-Engine/wiki/Introduction)
     * [Hello World](https://github.com/tippesi/Atlas-Engine/wiki/Hello-World)
