@@ -1,7 +1,7 @@
 # Hello World
 In this chapter of the tutorial series we will set up the engine and all dependencies. We will compile the project for the first time and display our first text using the text renderer. In this series we will use the [Clion IDE](https://www.jetbrains.com/clion/) to demonstrate the code because it is available on all major platforms. 
 ## Set up
-We first need to clone the repository. We will now download all the dependencies with the scripts in the dependencies folder. 
+We first need to clone the repository. We will then download all the dependencies with the scripts in the dependencies folder. 
 ![Scripts](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/scripts.png)
 After we've done that we can finally open the project with Clion. 
 ![Clion Open](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/clion_open.png)
@@ -84,7 +84,7 @@ Atlas::EngineInstance* GetEngineInstance() {
 
 }
 ```
-Additionally to the methods we also find two strings and a functions that returns an instance of the App class.
+Additionally to the methods we also find two strings and a functions that returns an instance of the App class. This is absolutely important because otherwise the App object wouldn't be created. The two strings must be declared somewhere in the codebase. They point the engine to the asset and shader folder location. The shader folder location is always expected to be relative to the asset folder. This means that the shaders should be stored in the folder "_../data/shader_" relative to the application. 
 ## Creating our own Hello World
 We now want to add two private members to the header of the App class.
 ```c
