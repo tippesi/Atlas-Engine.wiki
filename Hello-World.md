@@ -11,7 +11,7 @@ On Windows Clion might prompt that it's not possible to retrieve compiler inform
 ## Compile
 We should now be able to compile the project. Note that Clions build configuration might be set to Debug. In that case the engine will be significantly slower compared to release mode. The first time compiling the project might take a few minutes because of the dependencies. Afterwards a small window should open. Hurray, our first window!
 ## App overview
-We will now continue to explore the project. In the src folder there is a class called app. This is our main program.
+We will now continue to explore the project. In the src folder there is a class called App. This is our main program.
 ```c
 #ifndef AE_APP_H
 #define AE_APP_H
