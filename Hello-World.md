@@ -85,3 +85,32 @@ Atlas::EngineInstance* GetEngineInstance() {
 }
 ```
 Additionally to the methods we also find two strings and a functions that returns an instance of the App class.
+## Creating our own Hello World
+App.h
+```c
+private:
+    Atlas::Viewport viewport;
+
+    Atlas::Font font;
+```
+App::LoadContent:
+```c
+    viewport = Atlas::Viewport(0, 0, window.GetWidth(), window.GetHeight());
+
+    font = Atlas::Font("roboto.ttf", 88, 5);
+```
+```c
+viewport.Set(0, 0, window.GetWidth(), window.GetHeight());
+
+    std::string text = "Hello World!";
+
+    float width, height;
+    font.ComputeDimensions(text, 1.0f, &width, &height);
+
+    auto x = (float)window.GetWidth() / 2.0f - width / 2.0f;
+    auto y = (float)window.GetHeight() / 2.0f - height / 2.0f;
+
+    masterRenderer.textRenderer.Render(&viewport, &font, text,
+            x, y);
+```
+![Hello World](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/hello_world.png)
