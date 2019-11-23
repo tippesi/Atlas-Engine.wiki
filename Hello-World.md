@@ -98,7 +98,7 @@ The viewport is responsible which part of the window we can render to. It can be
     // Initialize the viewport and the font
     viewport = Atlas::Viewport(0, 0, window.GetWidth(), window.GetHeight());
 
-    font = Atlas::Font("roboto.ttf", 88, 5);
+    font = Atlas::Font("font/roboto.ttf", 88, 5);
 ```
 Here we just initialize both classes. The second paramter of the font is the pixel size at which the font at a scale of 1 will be rendered, while the third parameter is the padding between the edge of a glyph and the texture border. A larger padding allows for a larger distance field. The last change will be made to the **Render()** method:
 ```c
