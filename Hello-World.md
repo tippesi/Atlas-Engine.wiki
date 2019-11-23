@@ -86,31 +86,38 @@ Atlas::EngineInstance* GetEngineInstance() {
 ```
 Additionally to the methods we also find two strings and a functions that returns an instance of the App class.
 ## Creating our own Hello World
-App.h
+We now want to add two private members to the header of the App class.
 ```c
 private:
     Atlas::Viewport viewport;
 
     Atlas::Font font;
 ```
-App::LoadContent:
+The viewport is responsible which part of the window we can render to. It can be understood as a renderable window inside the window. With the font class it is possible to load a true type font and render it as signed distance fields. This should allow us to scale the font however we like. The only notable limitations are scaling it to small, where artifacts might show up. The next changes will be made to the **LoadContent()** method:
 ```c
+    // Initialize the viewport and the font
     viewport = Atlas::Viewport(0, 0, window.GetWidth(), window.GetHeight());
 
     font = Atlas::Font("roboto.ttf", 88, 5);
 ```
+Here we just initialize both classes. The second paramter of the font is the pixel size at which the font at a scale of 1 will be rendered, while the third parameter is the padding between the edge of a glyph and the texture border. A larger padding allows for a larger distance field. The last change will be made to the **Render()** method:
 ```c
-viewport.Set(0, 0, window.GetWidth(), window.GetHeight());
+    // Update the viewport in case the window size has changed
+    viewport.Set(0, 0, window.GetWidth(), window.GetHeight());
 
     std::string text = "Hello World!";
 
+    // We want to compute the text dimensions at a scale of 1.0
     float width, height;
     font.ComputeDimensions(text, 1.0f, &width, &height);
 
+    // We want to center the text horizontally and vertically
     auto x = (float)window.GetWidth() / 2.0f - width / 2.0f;
     auto y = (float)window.GetHeight() / 2.0f - height / 2.0f;
 
+    // Render the text using the text renderer
     masterRenderer.textRenderer.Render(&viewport, &font, text,
             x, y);
 ```
+Afterwards we can compile again and should see the text being rendered in the center of the window:
 ![Hello World](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/hello_world.png)
