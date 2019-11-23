@@ -2,4 +2,5 @@
   * [Tutorial](https://github.com/tippesi/Atlas-Engine/wiki/Tutorial)
     * [Introduction](https://github.com/tippesi/Atlas-Engine/wiki/Introduction)
     * [Hello World](https://github.com/tippesi/Atlas-Engine/wiki/Hello-World)
+    * [Debugging](https://github.com/tippesi/Atlas-Engine/wiki/Debugging)
     * [Multithreading](https://github.com/tippesi/Atlas-Engine/wiki/Multithreading-using-contexts)
