@@ -5,11 +5,11 @@ We first need to clone the repository. We will now download all the dependencies
 ![Scripts](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/scripts.png)
 After we've done that we can finally open the project with Clion. 
 ![Clion Open](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/clion_open.png)
-Just select the Git repository in the dialog box. If [CMake](https://cmake.org/) is already installed the Clion should configure the project. Afterwards it will look like this:
+Just select the Git repository in the dialog box. If [CMake](https://cmake.org/) is already installed then Clion should configure the project. Afterwards it will look like this:
 ![Clion Configure](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/clion_loaded.png)
 On Windows Clion might prompt that it's not possible to retrieve compiler information. In that case either install a suitable compiler (MSVC) or change the build settings in Clion to detect an already installed compiler.
 ## Compile
-We should now be able to compile the project. Note that Clions build configuration might be set to Debug. In that case the engine will be significantly slower compared to release mode. The first time compiling the project might take a few minutes because of the dependencies. Afterwards a small window should open. Hurray, our first window!
+We should now be able to compile the project. Note that Clions build configuration might be set to Debug. In that case the engine will be significantly slower compared to release mode (to change the configuration go to Settings->Build, Excecution, Deployment->CMake, and use + to add a configuration). The first time compiling the project might take a few minutes because of the dependencies. Afterwards a small window should open. Hurray, our first window!
 ## App overview
 We will now continue to explore the project. In the src folder there is a class called App. This is our main program.
 ```c
