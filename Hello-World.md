@@ -10,3 +10,78 @@ Just select the Git repository in the dialog box. If [CMake](https://cmake.org/)
 On Windows Clion might prompt that it's not possible to retrieve compiler information. In that case either install a suitable compiler (MSVC) or change the build settings in Clion to detect an already installed compiler.
 ## Compile
 We should now be able to compile the project. Note that Clions build configuration might be set to Debug. In that case the engine will be significantly slower compared to release mode. The first time compiling the project might take a few minutes because of the dependencies. Afterwards a small window should open. Hurray, our first window!
+## App overview
+We will now continue to explore the project. In the src folder there is a class called app. This is our main program.
+```c
+#ifndef AE_APP_H
+#define AE_APP_H
+
+#include <EngineInstance.h>
+#include <input/Mouse.h>
+#include <input/Keyboard.h>
+#include <input/Controller.h>
+#include <input/Touch.h>
+
+#define WINDOW_FLAGS AE_WINDOW_RESIZABLE | AE_WINDOW_HIGH_DPI
+
+class App : public Atlas::EngineInstance {
+
+public:
+	App() : EngineInstance("Atlas Engine", 1280, 720, WINDOW_FLAGS) {}
+
+	virtual void LoadContent() final;
+
+	virtual void UnloadContent() final;
+
+	virtual void Update(float deltaTime) final;
+
+	virtual void Render(float deltaTime) final;
+
+};
+
+#endif
+```
+As we examine the code of the header we can see that there are five methods.
+* **Contructor**: Is used to set up the main window. If you want to learn more of the Window class have a look at the [documentation](https://tippesi.github.io/Atlas-Engine/index.html).
+* **LoadContent()**: Will be called at the startup of the application, after the constructor. Should be used to set up all important classes and to load the app data.
+* **UnloadContent()**: Will be called when the app shuts down. Should be used to free all memory and to save important stuff to the harddrive.
+* **Update()**: Will be called every frame. Is always called before the Render() method. The time paramter is in seconds.
+* **Render()**: Will be called every frame. Is always called after the Update() method. The time paramter is in seconds.
+We will now take a look at the source file of the app, where the methods are implemented.
+```c
+#include "App.h"
+
+std::string Atlas::EngineInstance::assetDirectory = "../data";
+std::string Atlas::EngineInstance::shaderDirectory = "shader";
+
+void App::LoadContent() {
+
+
+
+}
+
+void App::UnloadContent() {
+
+
+
+}
+
+void App::Update(float deltaTime) {
+
+
+
+}
+
+void App::Render(float deltaTime) {
+
+
+
+}
+
+Atlas::EngineInstance* GetEngineInstance() {
+
+	return new App();
+
+}
+```
+Additionally to the methods we also find two strings and a functions that returns an instance of the App class.
