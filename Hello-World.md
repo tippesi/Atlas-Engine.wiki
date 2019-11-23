@@ -119,6 +119,6 @@ Here we just initialize both classes. The second paramter of the font is the pix
     masterRenderer.textRenderer.Render(&viewport, &font, text,
             x, y);
 ```
-Notice that there are several classes already present. This is the case because the App class is derived from EngineInstance. This gives us easy access to some important functionality, e.g. the master renderer and the window.
+You might have noticed that there are several classes already present. This is the case because the App class is derived from the EngineInstance class. This gives us an easy access to some important functionality, e.g. the master renderer and the window.
 Afterwards we can compile again and should see the text being rendered in the center of the window:
 ![Hello World](https://github.com/tippesi/Atlas-Engine/blob/master/wiki/tutorials/Hello%20World/hello_world.png)
