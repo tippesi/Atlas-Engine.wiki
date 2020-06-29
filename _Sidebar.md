@@ -5,3 +5,4 @@
     * [Debugging](https://github.com/tippesi/Atlas-Engine/wiki/Debugging)
     * [Actor, Mesh and Scene](https://github.com/tippesi/Atlas-Engine/wiki/Actor,-Mesh-and-Scene)
     * [Multithreading](https://github.com/tippesi/Atlas-Engine/wiki/Multithreading-using-contexts)
+    * [Copy constructors/assignment operators] (https://github.com/tippesi/Atlas-Engine/wiki/Copy-constructors)
