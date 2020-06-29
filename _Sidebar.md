@@ -6,4 +6,4 @@
     * [Actor, Mesh and Scene](https://github.com/tippesi/Atlas-Engine/wiki/Actor,-Mesh-and-Scene)
     * [Multithreading](https://github.com/tippesi/Atlas-Engine/wiki/Multithreading-using-contexts)
     * [Copy constructors/assignment operators](https://github.com/tippesi/Atlas-Engine/wiki/Copy-constructors-assignment-operators-and-graphic-API-objects)
-  * [Code example]
+  * [Code example](https://github.com/tippesi/Atlas-Engine/wiki/Code-example)
