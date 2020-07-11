@@ -42,7 +42,7 @@ public:
 #endif
 ```
 As we examine the code of the header we can see that there are five methods.
-* **Contructor**: Is used to set up the main window. If you want to learn more about the Window class have a look at the [documentation](https://tippesi.github.io/Atlas-Engine/index.html).
+* **Contructor**: Is used to set up the main window. If you want to learn more about the Window class have a look at the [documentation](https://tippesi.github.io/Atlas-Engine-Doc/index.html).
 * **LoadContent()**: Will be called at the startup of the application, after the constructor. Should be used to set up all important classes and to load the app data.
 * **UnloadContent()**: Will be called when the app shuts down. Should be used to free all memory and to save important stuff to the harddrive.
 * **Update()**: Will be called every frame. Is always called before the Render() method. The time paramter is in seconds.
